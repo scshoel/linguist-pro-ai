@@ -1,0 +1,6 @@
+{
+  "name": "Linguist Pro",
+  "description": "A powerful AI translator with real-time voice and text translation, offline caching, and customizable dictionaries.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
